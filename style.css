@@ -1,0 +1,48 @@
+/* 2. Styling Body */
+body {
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* 3. Styling Header */
+header {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* 4. Styling the Image */
+img {
+  max-width: 40%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+/* 5. Styling Sections */
+section {
+  margin: 20px;
+  padding: 15px;
+  background-color: #fff;
+  border-radius: 8px;
+}
+
+/* 6. Styling Lists */
+ul, ol {
+  padding-left: 20px;
+}
+li {
+  margin-bottom: 8px;
+}
+
+/* 7. Styling Nutrition Facts */
+.nutrition {
+  font-weight: bold;
+  background-color: #fffae6;
+  border: 1px solid #ccc;
+}
